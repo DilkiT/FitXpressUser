@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#2D1B0E"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:padding="20dp"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageButton
+            android:id="@+id/backButton"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="4dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_back"
+            android:scaleType="centerInside"
+            android:contentDescription="Back button" />
+
+
+        <!-- Profile Image -->
+        <ImageView
+            android:id="@+id/profileImage"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/bg_back_circle" />
+
+        <!-- Name -->
+        <TextView
+            android:id="@+id/nameText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Trainee Name"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_gravity="center" />
+
+        <!-- Specialty -->
+        <TextView
+            android:id="@+id/specialtyText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Specialty"
+            android:textColor="#D4A45A"
+            android:layout_gravity="center"
+            android:layout_marginTop="4dp" />
+
+        <!-- Experience -->
+        <TextView
+            android:id="@+id/experienceText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Experience"
+            android:textColor="#D4A45A"
+            android:layout_gravity="center"
+            android:layout_marginTop="2dp" />
+
+        <!-- Fee -->
+        <TextView
+            android:id="@+id/feeText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fee"
+            android:textColor="#D4A45A"
+            android:layout_gravity="center"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Calendar View -->
+
+        <!-- Selected Date -->
+        <CalendarView
+            android:id="@+id/calendarView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:theme="@style/CalendarViewCustom" />
+
+        <TextView
+            android:id="@+id/selectedDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Date: "
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="10dp" />
+
+        <!-- Selected Time -->
+        <TextView
+            android:id="@+id/selectedTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tap to pick time"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="10dp"
+            android:background="#40332B"
+            android:padding="10dp" />
+
+        <!-- Availability -->
+        <TextView
+            android:id="@+id/availabilityText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Availability: Checking..."
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="10dp" />
+
+        <!-- Check Availability Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/checkAvailabilityBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Check Availability"
+            android:textColor="#000000"
+            android:backgroundTint="#F3A71D"
+            android:layout_marginTop="10dp" />
+
+        <!-- Notes -->
+        <EditText
+            android:id="@+id/additionalNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Additional Notes (Optional)"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:backgroundTint="#D4A45A"
+            android:layout_marginTop="10dp"
+            android:textColor="#FFFFFF"
+            android:inputType="textMultiLine" />
+
+        <!-- Call Trainer Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/callTrainerBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Call Trainer"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#F3A71D" />
+
+        <!-- Confirm Booking Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/confirmBookingBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Confirm Booking"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#F3A71D" />
+    </LinearLayout>
+</ScrollView>

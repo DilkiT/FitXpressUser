@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">FitXpress</string>
+
+    <string name="back_button_description"> Back </string>
+
+
+        <string name="otp_digit_1_hint"> 1 </string>
+        <string name="otp_digit_2_hint"> 2 </string>
+        <string name="otp_digit_3_hint"> 3 </string>
+        <string name="otp_digit_4_hint"> 4 </string>
+        <string name="otp_digit_5_hint"> 5 </string>
+        <string name="otp_digit_6_hint"> 6 </string>
+
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="cd_filter_options_scroll_view">Scrollable filter options</string>
+
+</resources>

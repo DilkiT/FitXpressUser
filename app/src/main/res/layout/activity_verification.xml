@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tool="http://schemas.android.com/tools"
+    android:background="@drawable/loginbackgroundimg"
+    tool:context=".VerificationActivity">
+
+    <ImageButton
+        android:id="@+id/btnBack"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="35dp"
+        android:layout_marginTop="35dp"
+        android:background="@drawable/rectanglebackground"
+        android:padding="10dp"
+        android:src="@drawable/outline_arrow_back_ios_24"
+        android:contentDescription="@string/back_button_description"/>
+
+    <TextView
+        android:id="@+id/titleForgot"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter 6 - digit \nVerification Code"
+        android:textColor="#FFFFFFFF"
+        android:textStyle="bold"
+        android:textSize="24sp"
+        android:layout_below="@id/btnBack"
+        android:layout_marginTop="24dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="35dp"/>
+
+    <TextView
+        android:id="@+id/subTitleForgot"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="This code will expired in 1 minute"
+        android:textColor="#FFFFFFFF"
+        android:textSize="22sp"
+        android:layout_below="@id/titleForgot"
+        android:layout_marginTop="8dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="35dp"
+        android:layout_marginEnd="35dp"
+        android:lineSpacingExtra="4dp"/>
+
+    <LinearLayout
+        android:id="@+id/otpContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="300dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_centerHorizontal="true">
+
+        <EditText
+            android:id="@+id/otp1"
+            android:layout_width="0dp"
+            android:layout_height="65dp"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:background="@drawable/rounded_corners_background"
+            android:gravity="center"
+            android:inputType="number"
+            android:textColor="@android:color/black"
+            android:textSize="18sp"
+            android:maxLength="1"
+            android:hint="@string/otp_digit_1_hint"
+            android:autofillHints="smsOTPcode"
+            android:importantForAccessibility="yes"/>
+
+        <EditText
+            android:id="@+id/otp2"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="65dp"
+            android:layout_margin="4dp"
+            android:background="@drawable/rounded_corners_background"
+            android:gravity="center"
+            android:inputType="number"
+            android:textColor="@android:color/black"
+            android:textSize="18sp"
+            android:maxLength="1"
+            android:hint="@string/otp_digit_2_hint"
+            android:autofillHints="smsOTPcode"
+            android:importantForAccessibility="yes"/>
+
+        <EditText
+            android:id="@+id/otp3"
+            android:layout_width="0dp"
+            android:layout_height="65dp"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:background="@drawable/rounded_corners_background"
+            android:gravity="center"
+            android:inputType="number"
+            android:textColor="@android:color/black"
+            android:textSize="18sp"
+            android:maxLength="1"
+            android:hint="@string/otp_digit_3_hint"
+            android:autofillHints="smsOTPcode"
+            android:importantForAccessibility="yes"/>
+
+        <EditText
+            android:id="@+id/otp4"
+            android:layout_width="1dp"
+            android:layout_height="65dp"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:background="@drawable/rounded_corners_background"
+            android:gravity="center"
+            android:inputType="number"
+            android:textColor="@android:color/black"
+            android:textSize="18sp"
+            android:maxLength="1"
+            android:hint="@string/otp_digit_4_hint"
+            android:autofillHints="smsOTPcode"
+            android:importantForAccessibility="yes"/>
+
+        <EditText
+            android:id="@+id/otp5"
+            android:layout_width="1dp"
+            android:layout_height="65dp"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:background="@drawable/rounded_corners_background"
+            android:gravity="center"
+            android:inputType="number"
+            android:textColor="@android:color/black"
+            android:textSize="18sp"
+            android:maxLength="1"
+            android:hint="@string/otp_digit_5_hint"
+            android:autofillHints="smsOTPcode"
+            android:importantForAccessibility="yes"/>
+
+        <EditText
+            android:id="@+id/otp6"
+            android:layout_width="1dp"
+            android:layout_height="65dp"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:background="@drawable/rounded_corners_background"
+            android:gravity="center"
+            android:inputType="number"
+            android:textColor="@android:color/black"
+            android:textSize="18sp"
+            android:maxLength="1"
+            android:hint="@string/otp_digit_6_hint"
+            android:autofillHints="smsOTPcode"
+            android:importantForAccessibility="yes"/>
+    </LinearLayout>
+
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/progress_circular"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:indeterminate="true"
+        android:visibility="gone" />
+
+
+    <TextView
+        android:id="@+id/tvResendOtp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/otpContainer"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"
+        android:text="Didn't receive code? Resend"
+        android:textColor="#FFA500"
+        android:textSize="16sp"
+        android:padding="8dp"
+        android:visibility="gone"/> <!-- Initially hidden, show when timer expires or on error -->
+
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="80dp"
+        android:layout_marginLeft="80dp"
+        android:layout_marginRight="80dp"
+        android:backgroundTint="#FFA500"
+        android:padding="16dp"
+        android:text="Next"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:textSize="18sp"/>
+
+
+
+</RelativeLayout>

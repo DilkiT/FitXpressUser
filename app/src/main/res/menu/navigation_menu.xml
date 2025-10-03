@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/advance"
+        android:icon="@drawable/adv"
+        android:title="Advance Search"
+        />
+
+    <item
+        android:id="@+id/my_orders"
+        android:icon="@drawable/orders"
+        android:title="My Orders"
+        />
+
+    <item
+        android:id="@+id/location_nav"
+        android:icon="@drawable/location"
+        android:title="Location"
+        />
+
+    <item
+        android:id="@+id/about"
+        android:icon="@drawable/about"
+        android:title="About Us"
+        />
+</menu>

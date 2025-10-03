@@ -1,0 +1,44 @@
+# IDE files and directories
+        .gradle/
+        build/
+        captures/
+        local.properties
+        .idea/
+        *.iml
+        *.DS_Store
+        *.externalNativeBuild/
+        *~
+        *.swp
+
+        # Android Studio generated files
+        *.apk
+        *.aab
+        *.ap_
+        *.dex
+        *.class
+        *.arr
+        *.jar
+
+        # Google Services
+        # If you want to ignore google-services.json for specific reasons, uncomment the line below.
+        # Otherwise, it's often fine to commit it if everyone uses the same Firebase project.
+        # google-services.json
+
+        # Proguard/R8
+        proguard/
+        mapping.txt
+        seeds.txt
+        usage.txt
+
+        # Keystore files (NEVER commit these)
+        *.jks
+        *.keystore
+
+        # CMake
+        cmake-build-*/
+
+        # Log files
+        *.log
+
+        # Temp files
+        *.tmp
